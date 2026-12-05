@@ -1,0 +1,19 @@
+OpenPGP Key Migration Statement
+
+Old key (v4, RSA4096):
+	43C6EF37A79FA469D26B843D78B029123AFB53A0
+
+New key (v6, ML-DSA-87+Ed448):
+	6DB1E2BAF6117AD1CBB726A729EBED64F68A8EB3
+	2F85CF935AC23AD398E1D1A0
+
+Date: 2026-12-05
+Reason: moving to RFC 9580 / RFC 9980 post-quantum suites.
+
+The old key is superseded but will remain valid for signing Github
+commits due to the fact that Github does not support v6 keys.
+The old key will be revoked after Github supports v6, or there're
+actual clues that RSA are not safe enough.
+
+My public key fingerprints on social platforms and websites will be
+updated shortly.

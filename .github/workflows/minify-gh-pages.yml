@@ -43,6 +43,10 @@ jobs:
         run: |
           sudo mkdir -p ./_site/.well-known
           sudo cp -r ./.well-known/* ./_site/.well-known/
+      - name: Copy openpgp
+        run : |
+          sudo mkdir -p ./_site/openpgp
+          sudo cp -r ./openpgp/* ./_site/openpgp/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
   # Deployment job
